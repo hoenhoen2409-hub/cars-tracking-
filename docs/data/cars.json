@@ -4,873 +4,892 @@
     "year": 2023,
     "month": 1,
     "brands": {
-      "Toyota": 3023,
-      "Honda (car)": 1494,
-      "Thaco (total)": 4476,
+      "Toyota": 3023.0,
+      "Honda (car)": 1494.0,
+      "Thaco (total)": 4476.0,
       "VinFast": null,
-      "Hyundai (Thanh Cong)": 3496,
-      "Ford": 2360,
-      "Others": 2645
+      "Hyundai (Thanh Cong)": 3496.0,
+      "Ford": 2360.0,
+      "Others": 2645.0
     },
     "othersDetail": {
-      "Mitsubishi": 1145
+      "Mitsubishi": 1145.0
     },
     "total_market": null,
-    "vamaIndustryTotal": 13998
+    "vamaIndustryTotal": 13998.0
   },
   {
     "period": "2023-02",
     "year": 2023,
     "month": 2,
     "brands": {
-      "Toyota": 4887,
-      "Honda (car)": 1385,
-      "Thaco (total)": 6971,
+      "Toyota": 4887.0,
+      "Honda (car)": 1385.0,
+      "Thaco (total)": 6971.0,
       "VinFast": null,
-      "Hyundai (Thanh Cong)": 5467,
-      "Ford": 2632,
-      "Others": 4661
+      "Hyundai (Thanh Cong)": 5467.0,
+      "Ford": 2632.0,
+      "Others": 4661.0
     },
     "othersDetail": {
-      "Mitsubishi": 2279
+      "Mitsubishi": 2279.0
     },
     "total_market": null,
-    "vamaIndustryTotal": 23040
+    "vamaIndustryTotal": 23040.0
   },
   {
     "period": "2023-03",
     "year": 2023,
     "month": 3,
     "brands": {
-      "Toyota": 5656,
-      "Honda (car)": 1489,
-      "Thaco (total)": 8445,
+      "Toyota": 5656.0,
+      "Honda (car)": 1489.0,
+      "Thaco (total)": 8445.0,
       "VinFast": null,
-      "Hyundai (Thanh Cong)": 5773,
-      "Ford": 3676,
-      "Others": 7000
+      "Hyundai (Thanh Cong)": 5773.0,
+      "Ford": 3676.0,
+      "Others": 7000.0
     },
     "othersDetail": {
-      "Mitsubishi": 3656
+      "Mitsubishi": 3656.0
     },
     "total_market": null,
-    "vamaIndustryTotal": 26266
+    "vamaIndustryTotal": 26266.0
   },
   {
     "period": "2023-04",
     "year": 2023,
     "month": 4,
     "brands": {
-      "Toyota": 4247,
-      "Honda (car)": 1944,
-      "Thaco (total)": 6658,
+      "Toyota": 4247.0,
+      "Honda (car)": 1944.0,
+      "Thaco (total)": 6658.0,
       "VinFast": null,
-      "Hyundai (Thanh Cong)": 4592,
-      "Ford": 3298,
-      "Others": 4520
+      "Hyundai (Thanh Cong)": 4592.0,
+      "Ford": 3298.0,
+      "Others": 4520.0
     },
     "othersDetail": {
-      "Mitsubishi": 1700
+      "Mitsubishi": 1700.0
     },
     "total_market": null,
-    "vamaIndustryTotal": 22409
+    "vamaIndustryTotal": 22409.0
   },
   {
     "period": "2023-05",
     "year": 2023,
     "month": 5,
     "brands": {
-      "Toyota": 3734,
-      "Honda (car)": 1757,
-      "Thaco (total)": 6459,
+      "Toyota": 3734.0,
+      "Honda (car)": 1757.0,
+      "Thaco (total)": 6459.0,
       "VinFast": null,
-      "Hyundai (Thanh Cong)": 3575,
-      "Ford": 2336,
-      "Others": 4980
+      "Hyundai (Thanh Cong)": 3575.0,
+      "Ford": 2336.0,
+      "Others": 4980.0
     },
     "othersDetail": {
-      "Mitsubishi": 1803
+      "Mitsubishi": 1803.0
     },
     "total_market": null,
-    "vamaIndustryTotal": 20726
+    "vamaIndustryTotal": 20726.0
   },
   {
     "period": "2023-06",
     "year": 2023,
     "month": 6,
     "brands": {
-      "Toyota": 5090,
-      "Honda (car)": 1419,
-      "Thaco (total)": 7366,
+      "Toyota": 5090.0,
+      "Honda (car)": 1419.0,
+      "Thaco (total)": 7366.0,
       "VinFast": null,
-      "Hyundai (Thanh Cong)": 5108,
-      "Ford": 3121,
-      "Others": 4897
+      "Hyundai (Thanh Cong)": 5108.0,
+      "Ford": 3121.0,
+      "Others": 4897.0
     },
     "othersDetail": {
-      "Mitsubishi": 2264
+      "Mitsubishi": 2264.0
     },
     "total_market": null,
-    "vamaIndustryTotal": 23800
+    "vamaIndustryTotal": 23800.0
   },
   {
     "period": "2023-07",
     "year": 2023,
     "month": 7,
     "brands": {
-      "Toyota": 3813,
-      "Honda (car)": 1597,
-      "Thaco (total)": 8237,
+      "Toyota": 3813.0,
+      "Honda (car)": 1597.0,
+      "Thaco (total)": 8237.0,
       "VinFast": null,
-      "Hyundai (Thanh Cong)": 4035,
-      "Ford": 3150,
-      "Others": 6073
+      "Hyundai (Thanh Cong)": 4035.0,
+      "Ford": 3150.0,
+      "Others": 6073.0
     },
     "othersDetail": {
-      "Mitsubishi": 3518
+      "Mitsubishi": 3518.0
     },
     "total_market": null,
-    "vamaIndustryTotal": 24687
+    "vamaIndustryTotal": 24687.0
   },
   {
     "period": "2023-08",
     "year": 2023,
     "month": 8,
     "brands": {
-      "Toyota": 3922,
-      "Honda (car)": 1431,
-      "Thaco (total)": 7814,
+      "Toyota": 3922.0,
+      "Honda (car)": 1431.0,
+      "Thaco (total)": 7814.0,
       "VinFast": null,
-      "Hyundai (Thanh Cong)": 3145,
-      "Ford": 2795,
-      "Others": 4681
+      "Hyundai (Thanh Cong)": 3145.0,
+      "Ford": 2795.0,
+      "Others": 4681.0
     },
     "othersDetail": {
-      "Mitsubishi": 2418
+      "Mitsubishi": 2418.0
     },
     "total_market": null,
-    "vamaIndustryTotal": 22456
+    "vamaIndustryTotal": 22456.0
   },
   {
     "period": "2023-09",
     "year": 2023,
     "month": 9,
     "brands": {
-      "Toyota": 4118,
-      "Honda (car)": 2554,
-      "Thaco (total)": 8960,
+      "Toyota": 4118.0,
+      "Honda (car)": 2554.0,
+      "Thaco (total)": 8960.0,
       "VinFast": null,
-      "Hyundai (Thanh Cong)": 5977,
-      "Ford": 3118,
-      "Others": 5243
+      "Hyundai (Thanh Cong)": 5977.0,
+      "Ford": 3118.0,
+      "Others": 5243.0
     },
     "othersDetail": {
-      "Mitsubishi": 2863
+      "Mitsubishi": 2863.0
     },
     "total_market": null,
-    "vamaIndustryTotal": 25375
+    "vamaIndustryTotal": 25375.0
   },
   {
     "period": "2023-10",
     "year": 2023,
     "month": 10,
     "brands": {
-      "Toyota": 4041,
-      "Honda (car)": 2148,
-      "Thaco (total)": 9471,
+      "Toyota": 4041.0,
+      "Honda (car)": 2148.0,
+      "Thaco (total)": 9471.0,
       "VinFast": null,
-      "Hyundai (Thanh Cong)": 7458,
-      "Ford": 3062,
-      "Others": 4736
+      "Hyundai (Thanh Cong)": 7458.0,
+      "Ford": 3062.0,
+      "Others": 4736.0
     },
     "othersDetail": {
-      "Mitsubishi": 2457
+      "Mitsubishi": 2457.0
     },
     "total_market": null,
-    "vamaIndustryTotal": 25369
+    "vamaIndustryTotal": 25369.0
   },
   {
     "period": "2023-11",
     "year": 2023,
     "month": 11,
     "brands": {
-      "Toyota": 5833,
-      "Honda (car)": 2525,
-      "Thaco (total)": 9140,
+      "Toyota": 5833.0,
+      "Honda (car)": 2525.0,
+      "Thaco (total)": 9140.0,
       "VinFast": null,
-      "Hyundai (Thanh Cong)": 7980,
-      "Ford": 3922,
-      "Others": 5019
+      "Hyundai (Thanh Cong)": 7980.0,
+      "Ford": 3922.0,
+      "Others": 5019.0
     },
     "othersDetail": {
-      "Mitsubishi": 2517
+      "Mitsubishi": 2517.0
     },
     "total_market": null,
-    "vamaIndustryTotal": 26439
+    "vamaIndustryTotal": 26439.0
   },
   {
     "period": "2023-12",
     "year": 2023,
     "month": 12,
     "brands": {
-      "Toyota": 9050,
-      "Honda (car)": 4059,
-      "Thaco (total)": 10683,
+      "Toyota": 9050.0,
+      "Honda (car)": 4059.0,
+      "Thaco (total)": 10683.0,
       "VinFast": null,
-      "Hyundai (Thanh Cong)": 10884,
-      "Ford": 4854,
-      "Others": 7704
+      "Hyundai (Thanh Cong)": 10884.0,
+      "Ford": 4854.0,
+      "Others": 7704.0
     },
     "othersDetail": {
-      "Mitsubishi": 4274
+      "Mitsubishi": 4274.0
     },
     "total_market": null,
-    "vamaIndustryTotal": 38740
+    "vamaIndustryTotal": 38740.0
   },
   {
     "period": "2024-01",
     "year": 2024,
     "month": 1,
     "brands": {
-      "Toyota": 2208,
-      "Honda (car)": 2023,
-      "Thaco (total)": 5219,
+      "Toyota": 2208.0,
+      "Honda (car)": 2023.0,
+      "Thaco (total)": 5219.0,
       "VinFast": null,
-      "Hyundai (Thanh Cong)": 3569,
-      "Ford": 2671,
-      "Others": 4576
+      "Hyundai (Thanh Cong)": 3569.0,
+      "Ford": 2671.0,
+      "Others": 4576.0
     },
     "othersDetail": {
-      "Mitsubishi": 1793
+      "Mitsubishi": 1793.0
     },
     "total_market": null,
-    "vamaIndustryTotal": 19243
+    "vamaIndustryTotal": 19243.0
   },
   {
     "period": "2024-02",
     "year": 2024,
     "month": 2,
     "brands": {
-      "Toyota": 1248,
-      "Honda (car)": 1264,
-      "Thaco (total)": 3643,
+      "Toyota": 1248.0,
+      "Honda (car)": 1264.0,
+      "Thaco (total)": 3643.0,
       "VinFast": null,
-      "Hyundai (Thanh Cong)": 2033,
-      "Ford": 1664,
-      "Others": 2198
+      "Hyundai (Thanh Cong)": 2033.0,
+      "Ford": 1664.0,
+      "Others": 2198.0
     },
     "othersDetail": {
-      "Mitsubishi": 818
+      "Mitsubishi": 818.0
     },
     "total_market": null,
-    "vamaIndustryTotal": 11633
+    "vamaIndustryTotal": 11633.0
   },
   {
     "period": "2024-03",
     "year": 2024,
     "month": 3,
     "brands": {
-      "Toyota": 3865,
-      "Honda (car)": 2832,
-      "Thaco (total)": 6851,
+      "Toyota": 3865.0,
+      "Honda (car)": 2832.0,
+      "Thaco (total)": 6851.0,
       "VinFast": null,
-      "Hyundai (Thanh Cong)": 4542,
-      "Ford": 3686,
-      "Others": 6899
+      "Hyundai (Thanh Cong)": 4542.0,
+      "Ford": 3686.0,
+      "Others": 6899.0
     },
     "othersDetail": {
-      "Mitsubishi": 3439
+      "Mitsubishi": 3439.0
     },
     "total_market": null,
-    "vamaIndustryTotal": 27289
+    "vamaIndustryTotal": 27289.0
   },
   {
     "period": "2024-04",
     "year": 2024,
     "month": 4,
     "brands": {
-      "Toyota": 4483,
-      "Honda (car)": 1802,
-      "Thaco (total)": 6512,
+      "Toyota": 4483.0,
+      "Honda (car)": 1802.0,
+      "Thaco (total)": 6512.0,
       "VinFast": null,
-      "Hyundai (Thanh Cong)": 4276,
-      "Ford": 3053,
-      "Others": 5189
+      "Hyundai (Thanh Cong)": 4276.0,
+      "Ford": 3053.0,
+      "Others": 5189.0
     },
     "othersDetail": {
-      "Mitsubishi": 2508
+      "Mitsubishi": 2508.0
     },
     "total_market": null,
-    "vamaIndustryTotal": 24350
+    "vamaIndustryTotal": 24350.0
   },
   {
     "period": "2024-05",
     "year": 2024,
     "month": 5,
     "brands": {
-      "Toyota": 5356,
-      "Honda (car)": 1179,
-      "Thaco (total)": 6465,
+      "Toyota": 5356.0,
+      "Honda (car)": 1179.0,
+      "Thaco (total)": 6465.0,
       "VinFast": null,
-      "Hyundai (Thanh Cong)": 4914,
-      "Ford": 3270,
-      "Others": 5499
+      "Hyundai (Thanh Cong)": 4914.0,
+      "Ford": 3270.0,
+      "Others": 5499.0
     },
     "othersDetail": {
-      "Mitsubishi": 3151
+      "Mitsubishi": 3151.0
     },
     "total_market": null,
-    "vamaIndustryTotal": 25794
+    "vamaIndustryTotal": 25794.0
   },
   {
     "period": "2024-06",
     "year": 2024,
     "month": 6,
     "brands": {
-      "Toyota": 5178,
-      "Honda (car)": 1381,
-      "Thaco (total)": 7169,
+      "Toyota": 5178.0,
+      "Honda (car)": 1381.0,
+      "Thaco (total)": 7169.0,
       "VinFast": null,
-      "Hyundai (Thanh Cong)": 5047,
-      "Ford": 3307,
-      "Others": 4961
+      "Hyundai (Thanh Cong)": 5047.0,
+      "Ford": 3307.0,
+      "Others": 4961.0
     },
     "othersDetail": {
-      "Mitsubishi": 2913
+      "Mitsubishi": 2913.0
     },
     "total_market": null,
-    "vamaIndustryTotal": 26575
+    "vamaIndustryTotal": 26575.0
   },
   {
     "period": "2024-07",
     "year": 2024,
     "month": 7,
     "brands": {
-      "Toyota": 6479,
-      "Honda (car)": 2406,
-      "Thaco (total)": 6764,
+      "Toyota": 6479.0,
+      "Honda (car)": 2406.0,
+      "Thaco (total)": 6764.0,
       "VinFast": null,
-      "Hyundai (Thanh Cong)": 5329,
-      "Ford": 3150,
-      "Others": 5975
+      "Hyundai (Thanh Cong)": 5329.0,
+      "Ford": 3150.0,
+      "Others": 5975.0
     },
     "othersDetail": {
-      "Mitsubishi": 3835
+      "Mitsubishi": 3835.0
     },
     "total_market": null,
-    "vamaIndustryTotal": 28920
+    "vamaIndustryTotal": 28920.0
   },
   {
     "period": "2024-08",
     "year": 2024,
     "month": 8,
     "brands": {
-      "Toyota": 4700,
-      "Honda (car)": 1160,
-      "Thaco (total)": 6366,
+      "Toyota": 4700.0,
+      "Honda (car)": 1160.0,
+      "Thaco (total)": 6366.0,
       "VinFast": null,
-      "Hyundai (Thanh Cong)": 4679,
-      "Ford": 3270,
-      "Others": 5912
+      "Hyundai (Thanh Cong)": 4679.0,
+      "Ford": 3270.0,
+      "Others": 5912.0
     },
     "othersDetail": {
-      "Mitsubishi": 4091
+      "Mitsubishi": 4091.0
     },
     "total_market": null,
-    "vamaIndustryTotal": 25196
+    "vamaIndustryTotal": 25196.0
   },
   {
     "period": "2024-09",
     "year": 2024,
     "month": 9,
     "brands": {
-      "Toyota": 6986,
-      "Honda (car)": 3607,
-      "Thaco (total)": 9425,
+      "Toyota": 6986.0,
+      "Honda (car)": 3607.0,
+      "Thaco (total)": 9425.0,
       "VinFast": null,
-      "Hyundai (Thanh Cong)": 6518,
-      "Ford": 3967,
-      "Others": 8038
+      "Hyundai (Thanh Cong)": 6518.0,
+      "Ford": 3967.0,
+      "Others": 8038.0
     },
     "othersDetail": {
-      "Mitsubishi": 5385
+      "Mitsubishi": 5385.0
     },
     "total_market": null,
-    "vamaIndustryTotal": 36585
+    "vamaIndustryTotal": 36585.0
   },
   {
     "period": "2024-10",
     "year": 2024,
     "month": 10,
     "brands": {
-      "Toyota": 8736,
-      "Honda (car)": 3606,
-      "Thaco (total)": 10304,
+      "Toyota": 8736.0,
+      "Honda (car)": 3606.0,
+      "Thaco (total)": 10304.0,
       "VinFast": null,
-      "Hyundai (Thanh Cong)": 7639,
-      "Ford": 5052,
-      "Others": 7416
+      "Hyundai (Thanh Cong)": 7639.0,
+      "Ford": 5052.0,
+      "Others": 7416.0
     },
     "othersDetail": {
-      "Mitsubishi": 4401
+      "Mitsubishi": 4401.0
     },
     "total_market": null,
-    "vamaIndustryTotal": 38761
+    "vamaIndustryTotal": 38761.0
   },
   {
     "period": "2024-11",
     "year": 2024,
     "month": 11,
     "brands": {
-      "Toyota": 8695,
-      "Honda (car)": 4633,
-      "Thaco (total)": 12286,
+      "Toyota": 8695.0,
+      "Honda (car)": 4633.0,
+      "Thaco (total)": 12286.0,
       "VinFast": null,
-      "Hyundai (Thanh Cong)": 10303,
-      "Ford": 5593,
-      "Others": 8401
+      "Hyundai (Thanh Cong)": 10303.0,
+      "Ford": 5593.0,
+      "Others": 8401.0
     },
     "othersDetail": {
-      "Mitsubishi": 5056
+      "Mitsubishi": 5056.0
     },
     "total_market": null,
-    "vamaIndustryTotal": 39608
+    "vamaIndustryTotal": 39608.0
   },
   {
     "period": "2024-12",
     "year": 2024,
     "month": 12,
     "brands": {
-      "Toyota": 8642,
-      "Honda (car)": 2374,
-      "Thaco (total)": 6495,
+      "Toyota": 8642.0,
+      "Honda (car)": 2374.0,
+      "Thaco (total)": 6495.0,
       "VinFast": 20000.0,
-      "Hyundai (Thanh Cong)": 8316,
-      "Ford": 3492,
-      "Others": 6400
+      "Hyundai (Thanh Cong)": 8316.0,
+      "Ford": 3492.0,
+      "Others": 6400.0
     },
     "othersDetail": {
-      "Mitsubishi": 3808
+      "Mitsubishi": 3808.0
     },
     "total_market": 55719.0,
-    "vamaIndustryTotal": 31598
+    "vamaIndustryTotal": 31598.0
   },
   {
     "period": "2025-01",
     "year": 2025,
     "month": 1,
     "brands": {
-      "Toyota": 3346,
-      "Honda (car)": 1826,
-      "Thaco (total)": 5003,
+      "Toyota": 3346.0,
+      "Honda (car)": 1826.0,
+      "Thaco (total)": 5003.0,
       "VinFast": 10503.0,
-      "Hyundai (Thanh Cong)": 3074,
-      "Ford": 2452,
-      "Others": 3049
+      "Hyundai (Thanh Cong)": 3074.0,
+      "Ford": 2452.0,
+      "Others": 3049.0
     },
     "othersDetail": {
-      "Mitsubishi": 1716
+      "Mitsubishi": 1716.0
     },
     "total_market": 29253.0,
-    "vamaIndustryTotal": 18893
+    "vamaIndustryTotal": 18893.0
   },
   {
     "period": "2025-02",
     "year": 2025,
     "month": 2,
     "brands": {
-      "Toyota": 3114,
-      "Honda (car)": 1808,
-      "Thaco (total)": 6096,
+      "Toyota": 3114.0,
+      "Honda (car)": 1808.0,
+      "Thaco (total)": 6096.0,
       "VinFast": 12500.0,
-      "Hyundai (Thanh Cong)": 3022,
-      "Ford": 2758,
-      "Others": 3405
+      "Hyundai (Thanh Cong)": 3022.0,
+      "Ford": 2758.0,
+      "Others": 3405.0
     },
     "othersDetail": {
-      "Mitsubishi": 1792
+      "Mitsubishi": 1792.0
     },
     "total_market": 32703.0,
-    "vamaIndustryTotal": 21606
+    "vamaIndustryTotal": 21606.0
   },
   {
     "period": "2025-03",
     "year": 2025,
     "month": 3,
     "brands": {
-      "Toyota": 5370,
-      "Honda (car)": 2450,
-      "Thaco (total)": 7304,
+      "Toyota": 5370.0,
+      "Honda (car)": 2450.0,
+      "Thaco (total)": 7304.0,
       "VinFast": 12100.0,
-      "Hyundai (Thanh Cong)": 5368,
-      "Ford": 4272,
-      "Others": 6683
+      "Hyundai (Thanh Cong)": 5368.0,
+      "Ford": 4272.0,
+      "Others": 6683.0
     },
     "othersDetail": {
-      "Mitsubishi": 4412
+      "Mitsubishi": 4412.0
     },
     "total_market": 43547.0,
-    "vamaIndustryTotal": 31812
+    "vamaIndustryTotal": 31812.0
   },
   {
     "period": "2025-04",
     "year": 2025,
     "month": 4,
     "brands": {
-      "Toyota": 5566,
-      "Honda (car)": 2142,
-      "Thaco (total)": 7346,
+      "Toyota": 5566.0,
+      "Honda (car)": 2142.0,
+      "Thaco (total)": 7346.0,
       "VinFast": 9588.0,
-      "Hyundai (Thanh Cong)": 4470,
-      "Ford": 3997,
-      "Others": 4135
+      "Hyundai (Thanh Cong)": 4470.0,
+      "Ford": 3997.0,
+      "Others": 4135.0
     },
     "othersDetail": {
-      "Mitsubishi": 2038
+      "Mitsubishi": 2038.0
     },
     "total_market": 37244.0,
-    "vamaIndustryTotal": 29585
+    "vamaIndustryTotal": 29585.0
   },
   {
     "period": "2025-05",
     "year": 2025,
     "month": 5,
     "brands": {
-      "Toyota": 5665,
-      "Honda (car)": 1484,
-      "Thaco (total)": 6961,
+      "Toyota": 5665.0,
+      "Honda (car)": 1484.0,
+      "Thaco (total)": 6961.0,
       "VinFast": 11496.0,
-      "Hyundai (Thanh Cong)": 4063,
-      "Ford": 4054,
-      "Others": 4494
+      "Hyundai (Thanh Cong)": 4063.0,
+      "Ford": 4054.0,
+      "Others": 4494.0
     },
     "othersDetail": {
-      "Mitsubishi": 2172
+      "Mitsubishi": 2172.0
     },
     "total_market": 38217.0,
-    "vamaIndustryTotal": 29210
+    "vamaIndustryTotal": 29210.0
   },
   {
     "period": "2025-06",
     "year": 2025,
     "month": 6,
     "brands": {
-      "Toyota": 6213,
-      "Honda (car)": 1523,
-      "Thaco (total)": 7894,
+      "Toyota": 6213.0,
+      "Honda (car)": 1523.0,
+      "Thaco (total)": 7894.0,
       "VinFast": 11382.0,
-      "Hyundai (Thanh Cong)": 4197,
-      "Ford": 4167,
-      "Others": 5996
+      "Hyundai (Thanh Cong)": 4197.0,
+      "Ford": 4167.0,
+      "Others": 5996.0
     },
     "othersDetail": {
-      "Mitsubishi": 3663
+      "Mitsubishi": 3663.0
     },
     "total_market": 41372.0,
-    "vamaIndustryTotal": 31977
+    "vamaIndustryTotal": 31977.0
   },
   {
     "period": "2025-07",
     "year": 2025,
     "month": 7,
     "brands": {
-      "Toyota": 6668,
-      "Honda (car)": 2617,
-      "Thaco (total)": 7550,
+      "Toyota": 6668.0,
+      "Honda (car)": 2617.0,
+      "Thaco (total)": 7550.0,
       "VinFast": 11479.0,
-      "Hyundai (Thanh Cong)": 3601,
-      "Ford": 4139,
-      "Others": 5599
+      "Hyundai (Thanh Cong)": 3601.0,
+      "Ford": 4139.0,
+      "Others": 5599.0
     },
     "othersDetail": {
-      "Mitsubishi": 3231
+      "Mitsubishi": 3231.0
     },
     "total_market": 41653.0,
-    "vamaIndustryTotal": 31739
+    "vamaIndustryTotal": 31739.0
   },
   {
     "period": "2025-08",
     "year": 2025,
     "month": 8,
     "brands": {
-      "Toyota": 5171,
-      "Honda (car)": 2275,
-      "Thaco (total)": 5949,
+      "Toyota": 5171.0,
+      "Honda (car)": 2275.0,
+      "Thaco (total)": 5949.0,
       "VinFast": 10922.0,
-      "Hyundai (Thanh Cong)": 3701,
-      "Ford": 3546,
-      "Others": 4747
+      "Hyundai (Thanh Cong)": 3701.0,
+      "Ford": 3546.0,
+      "Others": 4747.0
     },
     "othersDetail": {
-      "Mitsubishi": 2180
+      "Mitsubishi": 2180.0
     },
     "total_market": 36311.0,
-    "vamaIndustryTotal": 25973
+    "vamaIndustryTotal": 25973.0
   },
   {
     "period": "2025-09",
     "year": 2025,
     "month": 9,
     "brands": {
-      "Toyota": 7013,
-      "Honda (car)": 1704,
-      "Thaco (total)": 6581,
+      "Toyota": 7013.0,
+      "Honda (car)": 1704.0,
+      "Thaco (total)": 6581.0,
       "VinFast": 13914.0,
-      "Hyundai (Thanh Cong)": 4296,
-      "Ford": 4270,
-      "Others": 6723
+      "Hyundai (Thanh Cong)": 4296.0,
+      "Ford": 4270.0,
+      "Others": 6723.0
     },
     "othersDetail": {
-      "Mitsubishi": 3805
+      "Mitsubishi": 3805.0
     },
     "total_market": 44501.0,
-    "vamaIndustryTotal": 30688
+    "vamaIndustryTotal": 30688.0
   },
   {
     "period": "2025-10",
     "year": 2025,
     "month": 10,
     "brands": {
-      "Toyota": 7768,
-      "Honda (car)": 3314,
-      "Thaco (total)": 7581,
+      "Toyota": 7768.0,
+      "Honda (car)": 3314.0,
+      "Thaco (total)": 7581.0,
       "VinFast": 20380.0,
-      "Hyundai (Thanh Cong)": 5260,
-      "Ford": 5206,
-      "Others": 7975
+      "Hyundai (Thanh Cong)": 5260.0,
+      "Ford": 5206.0,
+      "Others": 7975.0
     },
     "othersDetail": {
-      "Mitsubishi": 5082
+      "Mitsubishi": 5082.0
     },
     "total_market": 57484.0,
-    "vamaIndustryTotal": 37910
+    "vamaIndustryTotal": 37910.0
   },
   {
     "period": "2025-11",
     "year": 2025,
     "month": 11,
     "brands": {
-      "Toyota": 7731,
-      "Honda (car)": 3986,
-      "Thaco (total)": 8612,
+      "Toyota": 7731.0,
+      "Honda (car)": 3986.0,
+      "Thaco (total)": 8612.0,
       "VinFast": 23186.0,
-      "Hyundai (Thanh Cong)": 5463,
-      "Ford": 5446,
-      "Others": 7914
+      "Hyundai (Thanh Cong)": 5463.0,
+      "Ford": 5446.0,
+      "Others": 7914.0
     },
     "othersDetail": {
-      "Mitsubishi": 5056
+      "Mitsubishi": 5056.0
     },
     "total_market": 62338.0,
-    "vamaIndustryTotal": 39338
+    "vamaIndustryTotal": 39338.0
   },
   {
     "period": "2025-12",
     "year": 2025,
     "month": 12,
     "brands": {
-      "Toyota": 8329,
-      "Honda (car)": 3590,
-      "Thaco (total)": 12065,
+      "Toyota": 8329.0,
+      "Honda (car)": 3590.0,
+      "Thaco (total)": 12065.0,
       "VinFast": 27649.0,
-      "Hyundai (Thanh Cong)": 6704,
-      "Ford": 6143,
-      "Others": 12574
+      "Hyundai (Thanh Cong)": 6704.0,
+      "Ford": 6143.0,
+      "Others": 12574.0
     },
     "othersDetail": {
-      "Mitsubishi": 8960
+      "Mitsubishi": 8960.0
     },
     "total_market": 77054.0,
-    "vamaIndustryTotal": 47067
+    "vamaIndustryTotal": 47067.0
   },
   {
     "period": "2026-01",
     "year": 2026,
     "month": 1,
     "brands": {
-      "Toyota": 4852,
-      "Honda (car)": 2712,
-      "Thaco (total)": 9267,
+      "Toyota": 4852.0,
+      "Honda (car)": 2712.0,
+      "Thaco (total)": 9267.0,
       "VinFast": 16172.0,
-      "Hyundai (Thanh Cong)": 5872,
-      "Ford": 5121,
-      "Others": 7822
+      "Hyundai (Thanh Cong)": 5872.0,
+      "Ford": 5121.0,
+      "Others": 7822.0
     },
     "othersDetail": {
-      "Mitsubishi": 5039
+      "Mitsubishi": 5039.0
     },
     "total_market": 51818.0,
-    "vamaIndustryTotal": 36875
+    "vamaIndustryTotal": 36875.0
   },
   {
     "period": "2026-02",
     "year": 2026,
     "month": 2,
     "brands": {
-      "Toyota": 3890,
-      "Honda (car)": 1052,
-      "Thaco (total)": 5037,
+      "Toyota": 3890.0,
+      "Honda (car)": 1052.0,
+      "Thaco (total)": 5037.0,
       "VinFast": 9903.0,
-      "Hyundai (Thanh Cong)": 3080,
-      "Ford": 2473,
-      "Others": 3213
+      "Hyundai (Thanh Cong)": 3080.0,
+      "Ford": 2473.0,
+      "Others": 3213.0
     },
     "othersDetail": {
-      "Mitsubishi": 1784
+      "Mitsubishi": 1784.0
     },
     "total_market": 28648.0,
-    "vamaIndustryTotal": 19278
+    "vamaIndustryTotal": 19278.0
   },
   {
     "period": "2026-03",
     "year": 2026,
     "month": 3,
     "brands": {
-      "Toyota": 8143,
-      "Honda (car)": 1839,
-      "Thaco (total)": 8787,
+      "Toyota": 8143.0,
+      "Honda (car)": 1839.0,
+      "Thaco (total)": 8787.0,
       "VinFast": 27609.0,
-      "Hyundai (Thanh Cong)": 4546,
-      "Ford": 4538,
-      "Others": 8044
+      "Hyundai (Thanh Cong)": 4546.0,
+      "Ford": 4538.0,
+      "Others": 8044.0
     },
     "othersDetail": {
-      "Mitsubishi": 5086
+      "Mitsubishi": 5086.0
     },
     "total_market": 63506.0,
-    "vamaIndustryTotal": 38704
+    "vamaIndustryTotal": 38704.0
   },
   {
     "period": "2026-04",
     "year": 2026,
     "month": 4,
     "brands": {
-      "Toyota": 6378,
-      "Honda (car)": 1830,
-      "Thaco (total)": 7756,
+      "Toyota": 6378.0,
+      "Honda (car)": 1830.0,
+      "Thaco (total)": 7756.0,
       "VinFast": 24774.0,
-      "Hyundai (Thanh Cong)": 3904,
-      "Ford": 2866,
-      "Others": 5649
+      "Hyundai (Thanh Cong)": 3904.0,
+      "Ford": 2866.0,
+      "Others": 5649.0
     },
     "othersDetail": {
-      "Mitsubishi": 3439
+      "Mitsubishi": 3439.0
     },
     "total_market": 53157.0,
-    "vamaIndustryTotal": 31937
+    "vamaIndustryTotal": 31937.0
   },
   {
     "period": "2026-05",
     "year": 2026,
     "month": 5,
     "brands": {
-      "Toyota": 5653,
-      "Honda (car)": 1870,
-      "Thaco (total)": 7341,
+      "Toyota": 5653.0,
+      "Honda (car)": 1870.0,
+      "Thaco (total)": 7341.0,
       "VinFast": 19503.0,
-      "Hyundai (Thanh Cong)": 3921,
-      "Ford": 3493,
-      "Others": 5779
+      "Hyundai (Thanh Cong)": 3921.0,
+      "Ford": 3493.0,
+      "Others": 5779.0
     },
     "othersDetail": {
-      "Mitsubishi": 3111
+      "Mitsubishi": 3111.0
     },
     "total_market": 47560.0,
-    "vamaIndustryTotal": 29935
+    "vamaIndustryTotal": 29935.0
   },
   {
     "period": "2026-06",
     "year": 2026,
     "month": 6,
     "brands": {
-      "Toyota": 6494,
-      "Honda (car)": 2002,
-      "Thaco (total)": 7365,
+      "Toyota": 6494.0,
+      "Honda (car)": 2002.0,
+      "Thaco (total)": 7365.0,
       "VinFast": 17955.0,
-      "Hyundai (Thanh Cong)": 3746,
-      "Ford": 2741,
-      "Others": 5754
+      "Hyundai (Thanh Cong)": 3746.0,
+      "Ford": 2741.0,
+      "Others": 5754.0
     },
     "othersDetail": {
-      "Mitsubishi": 3158
+      "Mitsubishi": 3158.0
     },
     "total_market": 46057.0,
-    "vamaIndustryTotal": 31104
+    "vamaIndustryTotal": 31104.0
   },
   {
     "period": "2026-07",
     "year": 2026,
     "month": 7,
     "brands": {
-      "Toyota": 6866,
-      "Honda (car)": 2129,
-      "Thaco (total)": 7505,
+      "Toyota": 6866.0,
+      "Honda (car)": 2129.0,
+      "Thaco (total)": 7505.0,
       "VinFast": 21781.0,
-      "Hyundai (Thanh Cong)": 3543,
-      "Ford": 3129,
-      "Others": 5617
+      "Hyundai (Thanh Cong)": 3543.0,
+      "Ford": 3129.0,
+      "Others": 5617.0
     },
     "othersDetail": {
-      "Mitsubishi": 3216
+      "Mitsubishi": 3216.0
     },
     "total_market": 50570.0,
-    "vamaIndustryTotal": 33707
+    "vamaIndustryTotal": 33707.0
   },
   {
     "period": "2026-08",
     "year": 2026,
     "month": 8,
     "brands": {
-      "Toyota": 4767,
-      "Honda (car)": 1001,
-      "Thaco (total)": 5983,
+      "Toyota": 4767.0,
+      "Honda (car)": 1001.0,
+      "Thaco (total)": 5983.0,
       "VinFast": 20161.0,
-      "Hyundai (Thanh Cong)": 2928,
-      "Ford": 2242,
-      "Others": 4898
+      "Hyundai (Thanh Cong)": 2928.0,
+      "Ford": 2242.0,
+      "Others": 4898.0
     },
     "othersDetail": {
-      "Mitsubishi": 3209
+      "Mitsubishi": 3209.0
     },
     "total_market": 41980.0,
-    "vamaIndustryTotal": 25395
+    "vamaIndustryTotal": 25395.0
   },
   {
     "period": "2026-09",
     "year": 2026,
     "month": 9,
     "brands": {
-      "Toyota": 6935,
-      "Honda (car)": 1502,
-      "Thaco (total)": 7509,
+      "Toyota": 6935.0,
+      "Honda (car)": 1502.0,
+      "Thaco (total)": 7509.0,
       "VinFast": 23624.0,
-      "Hyundai (Thanh Cong)": 3872,
-      "Ford": 3750,
-      "Others": 6513
+      "Hyundai (Thanh Cong)": 3872.0,
+      "Ford": 3750.0,
+      "Others": 6513.0
     },
     "othersDetail": {
-      "Mitsubishi": 3890
+      "Mitsubishi": 3890.0
     },
     "total_market": 53705.0,
-    "vamaIndustryTotal": 35094
+    "vamaIndustryTotal": 35094.0
   },
   {
     "period": "2026-10",
     "year": 2026,
     "month": 10,
     "brands": {
-      "Toyota": 6132,
-      "Honda (car)": 1657,
-      "Thaco (total)": 7835,
+      "Toyota": 6132.0,
+      "Honda (car)": 1657.0,
+      "Thaco (total)": 7835.0,
       "VinFast": 22896.0,
-      "Hyundai (Thanh Cong)": 3422,
-      "Ford": 2561,
-      "Others": 4621
+      "Hyundai (Thanh Cong)": 3422.0,
+      "Ford": 2561.0,
+      "Others": 4621.0
     },
     "othersDetail": {
-      "Mitsubishi": 2179
+      "Mitsubishi": 2179.0
     },
     "total_market": 49124.0,
-    "vamaIndustryTotal": 28957
+    "vamaIndustryTotal": 28957.0
+  },
+  {
+    "period": "2026-11",
+    "year": 2026,
+    "month": 11,
+    "brands": {
+      "Toyota": null,
+      "Honda (car)": null,
+      "Thaco (total)": null,
+      "VinFast": 19435.0,
+      "Hyundai (Thanh Cong)": null,
+      "Ford": null,
+      "Others": null
+    },
+    "othersDetail": {
+      "Mitsubishi": null
+    },
+    "total_market": null,
+    "vamaIndustryTotal": null
   }
 ]

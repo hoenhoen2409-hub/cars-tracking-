@@ -394,5 +394,17 @@
     "totalEstimated": false,
     "source_url": "https://www.customs.gov.vn/index.jsp?pageId=442&tkId=10228",
     "note": null
+  },
+  {
+    "period": "2026-10",
+    "year": 2026,
+    "month": 10,
+    "china": 1675,
+    "total": 2899,
+    "totalValueUsd": 81256396.0,
+    "chinaEstimated": false,
+    "totalEstimated": false,
+    "source_url": "https://www.customs.gov.vn/index.jsp?pageId=442&tkId=10291",
+    "note": null
   }
 ]
