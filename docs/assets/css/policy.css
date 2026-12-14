@@ -71,3 +71,8 @@
 @media (max-width: 520px) {
   .lez-tabs, .chain { grid-template-columns: 1fr; }
 }
+
+/* Entry points under the hero, so §5 is reachable without scrolling past §1-§4. */
+.lez-shortcuts { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 16px 0 4px; font-size: var(--t-body); font-weight: 700; }
+.lez-shortcuts a { padding: 10px 20px; border-radius: var(--radius-sm); background: var(--accent); color: #fff; }
+.lez-shortcuts a:hover { background: var(--accent-ink); color: #fff; }
