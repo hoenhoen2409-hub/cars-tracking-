@@ -9,6 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="./assets/css/tokens.css?v=663477de77" />
 <link rel="stylesheet" href="./assets/css/styles.css?v=1844a6d362" />
+<link rel="stylesheet" href="./assets/css/policy.css?v=18d73b1563" />
 </head>
 <body>
 
@@ -16,6 +17,7 @@
   <header class="topbar">
     <div class="brand">VN Auto &amp; Motorbike Sales</div>
     <nav>
+      <a href="#policy-section">LEZ Roadmap</a>
       <a href="https://github.com/hoenhoen2409-hub/cars-tracking-" target="_blank" rel="noopener">View on GitHub</a>
       <button class="btn" id="car-csv-btn">Cars CSV</button>
       <button class="btn primary" id="moto-csv-btn">Moto CSV</button>
@@ -317,6 +319,154 @@
       <span class="right">As of 01/12/2026</span>
     </div>
 
+    <div class="lez-tabs" role="tablist" aria-label="Policy level">
+      <button type="button" role="tab" data-level="nat" aria-selected="true"><b>National</b><span>Legal framework &amp; inspection roadmap</span></button>
+      <button type="button" role="tab" data-level="hn" aria-selected="false"><b>Hanoi</b><span>LEZ map &amp; timeline</span></button>
+      <button type="button" role="tab" data-level="hcm" aria-selected="false"><b>HCMC</b><span>Draft LEZ map &amp; timeline</span></button>
+    </div>
+
+    <!-- National -->
+    <div class="card lez-panel" id="lez-nat" role="tabpanel">
+      <div>
+        <h4>Policy chain</h4>
+        <div class="chain">
+          <div class="chain-col">
+            <h4>1 &middot; Legal framework</h4>
+            <div class="chain-item"><span class="d">07/2022</span><b>Decision 876/QD-TTg</b>Green transport target to 2050</div>
+            <div class="chain-item"><span class="d">06/2024</span><b>Capital Law 39/2024</b>Defines LEZ, empowers Hanoi</div>
+            <div class="chain-item"><span class="d">06/2024</span><b>Traffic Safety Law 36/2024</b>Mandatory motorbike emission inspection</div>
+            <div class="chain-item"><span class="d">11/2024</span><b>Decision 19/2024</b>Emission standards for new vehicles</div>
+          </div>
+          <div class="chain-col">
+            <h4>2 &middot; Enforcement pressure</h4>
+            <div class="chain-item"><span class="d">12/07/2025</span><b>Directive 20/CT-TTg</b>Hanoi: no gasoline motorbikes in Ring Road 1 from 07/2026, Ring Road 2 in 2028, Ring Road 3 in 2030<span class="moved">Private motorbike ban moved: <s>01/07/2026</s> &rarr; 01/01/2028</span></div>
+          </div>
+          <div class="chain-col">
+            <h4>3 &middot; Technical tools</h4>
+            <div class="chain-item"><span class="d">12/2025</span><b>Circular 92/2025, QCVN 99:2025</b>Emission standard for in-use motorbikes, 4 levels</div>
+            <div class="chain-item"><span class="d">04/2026</span><b>Decision 13/2026</b>Inspection roadmap by city<span class="moved">Hanoi, HCMC start moved: <s>01/01/2027</s> (first draft) &rarr; 01/07/2027</span></div>
+          </div>
+          <div class="chain-col">
+            <h4>4 &middot; EV incentives</h4>
+            <div class="chain-item"><span class="d">06/2026</span><b>Decree 202/2026</b>Battery EV registration fee 0% to end-2030 (effective 01/03/2027)</div>
+            <div class="chain-item"><span class="d">04/2026</span><b>Law 09/2026</b>Sub-9-seat EV consumption tax 3% to 2030, 11% from 2031</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h4>Timeline</h4>
+        <div class="rm-wrap"><div class="rm">
+          <div class="rm-step"><div class="rm-date">06/2024</div><div class="rm-t">Two framework laws</div><div class="rm-d">Effective 01/01/2025</div></div>
+          <div class="rm-step"><div class="rm-date">07/2025</div><div class="rm-t">Directive 20</div><div class="rm-d">Hard dates for Hanoi</div></div>
+          <div class="rm-step"><div class="rm-date">12/2025</div><div class="rm-t">QCVN 99:2025</div><div class="rm-d">Pass/fail yardstick</div></div>
+          <div class="rm-step"><div class="rm-date">04/2026</div><div class="rm-t">Decision 13/2026</div><div class="rm-d">Inspection roadmap</div></div>
+          <div class="rm-now"><span>12/2026</span></div>
+          <div class="rm-step fut"><div class="rm-date">01/03/2027</div><div class="rm-t">New registration fee decree</div><div class="rm-d">Takes effect</div></div>
+          <div class="rm-step fut"><div class="rm-date">01/07/2027</div><div class="rm-t">Motorbike inspection</div><div class="rm-d">Hanoi and HCMC</div></div>
+          <div class="rm-step fut"><div class="rm-date">01/07/2028</div><div class="rm-t">3 more cities</div><div class="rm-d">Hai Phong, Da Nang, Can Tho</div></div>
+          <div class="rm-step fut"><div class="rm-date">01/07/2030</div><div class="rm-t">Nationwide</div><div class="rm-d">Remaining provinces</div></div>
+          <div class="rm-step fut"><div class="rm-date">2031</div><div class="rm-t">EV consumption tax up</div><div class="rm-d">3% to 11%</div></div>
+        </div></div>
+      </div>
+    </div>
+
+    <!-- Hanoi -->
+    <div class="card lez-panel" id="lez-hn" role="tabpanel" hidden>
+      <div class="lez-grid">
+        <div>
+          <svg class="lez-map" viewBox="0 0 440 440" role="img" aria-label="Schematic of Hanoi low-emission zones by ring road">
+            <circle class="z-plan" cx="220" cy="220" r="200"/>
+            <circle class="z-plan" cx="220" cy="220" r="140"/>
+            <circle class="z-plan-fill" cx="220" cy="220" r="88"/>
+            <circle class="z-prop" cx="214" cy="226" r="44"/>
+            <circle class="z-active" cx="222" cy="220" r="20"/>
+            <text class="z-lbl" x="220" y="40">Ring Road 3</text>
+            <text class="z-lbl" x="220" y="100">Ring Road 2</text>
+            <text class="z-lbl" x="220" y="152">Ring Road 1</text>
+            <g class="mk"><circle cx="222" cy="220" r="10"/><text x="222" y="220">1</text></g>
+            <g class="mk"><circle cx="190" cy="252" r="10"/><text x="190" y="252">2</text></g>
+            <g class="mk"><circle cx="290" cy="190" r="10"/><text x="290" y="190">3</text></g>
+            <g class="mk"><circle cx="340" cy="140" r="10"/><text x="340" y="140">4</text></g>
+            <g class="mk"><circle cx="384" cy="100" r="10"/><text x="384" y="100">5</text></g>
+            <text class="z-note" x="220" y="326">Hoan Kiem Lake area</text>
+          </svg>
+          <div class="lez-caption">Schematic, not to scale</div>
+        </div>
+        <ul class="zone-list">
+          <li><span class="n">1</span><div><b>Hoan Kiem ward, areas 1 and 2</b><span class="tag tag-on">In force</span><br>From 01/07/2026. Gasoline ride-hailing motorbikes banned Fri 18:00&ndash;24:00, Sat&ndash;Sun 06:00&ndash;24:00.</div></li>
+          <li><span class="n">2</span><div><b>Phase 2 pilot, c. 5.7 km&sup2; (Hoan Kiem, Cua Nam)</b><span class="tag tag-prop">Proposed</span><br>From 01/01/2027 if approved. Adds a ban on 2&ndash;3.5 t trucks.</div></li>
+          <li><span class="n">3</span><div><b>Ring Road 1, from 01/01/2028</b><span class="tag tag-plan">Scheduled</span><br>Ban on non-compliant private gasoline motorbikes.<span class="moved">Moved: <s>01/07/2026</s> &rarr; 01/01/2028</span></div></li>
+          <li><span class="n">4</span><div><b>Part of Ring Road 2, from 01/01/2028</b><span class="tag tag-plan">Scheduled</span><br>Phase 2 extension. Start date of the curb on cars below Level 4 (Phase 1 vs 2028) to be verified.</div></li>
+          <li><span class="n">5</span><div><b>Ring Road 3 inward, from 01/01/2030</b><span class="tag tag-plan">Scheduled</span><br>Restrictions on all non-compliant private gasoline vehicles.</div></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Timeline</h4>
+        <div class="rm-wrap"><div class="rm">
+          <div class="rm-step old"><div class="rm-date">12/2024</div><div class="rm-t">Resolution 47/2024</div><div class="rm-d">Framework only; superseded</div></div>
+          <div class="rm-step"><div class="rm-date">07/2025</div><div class="rm-t">Directive 20</div><div class="rm-d">Ring Road 1 from 07/2026</div></div>
+          <div class="rm-step"><div class="rm-date">11/2025</div><div class="rm-t">Resolution 57/2025</div><div class="rm-d">4 phases, 9 wards</div></div>
+          <div class="rm-step"><div class="rm-date">06/2026</div><div class="rm-t">Res. 34 + Dec. 3273</div><div class="rm-d">Narrowed to Hoan Kiem core</div></div>
+          <div class="rm-step"><div class="rm-date">07/2026</div><div class="rm-t">LEZ live; Plan 295</div><div class="rm-d">Swap support up to VND 20 m (poor households)</div></div>
+          <div class="rm-now"><span>12/2026</span></div>
+          <div class="rm-step fut"><div class="rm-date">01/2027</div><div class="rm-t">Phase 2 pilot</div><div class="rm-d">Proposed, pending approval</div></div>
+          <div class="rm-step fut"><div class="rm-date">07/2027</div><div class="rm-t">Motorbike inspection</div><div class="rm-d">Starts in Hanoi</div></div>
+          <div class="rm-step fut"><div class="rm-date">01/2028</div><div class="rm-t">Private motorbike ban</div><div class="rm-d">Non-compliant, Ring Road 1</div></div>
+          <div class="rm-step fut"><div class="rm-date">2030</div><div class="rm-t">Ring Road 3</div><div class="rm-d">Full extension</div></div>
+        </div></div>
+      </div>
+      <div class="lez-now"><ul>
+        <li><b>Vietnam's first LEZ is running</b>, but only restricts gasoline ride-hailing motorbikes in set hours.</li>
+        <li><b>Private gasoline motorbikes are not yet banned</b> (01/01/2028).</li>
+      </ul></div>
+    </div>
+
+    <!-- HCMC -->
+    <div class="card lez-panel" id="lez-hcm" role="tabpanel" hidden>
+      <div class="lez-grid">
+        <div>
+          <svg class="lez-map" viewBox="0 0 440 400" role="img" aria-label="Schematic of HCMC draft low-emission zones">
+            <ellipse class="z-draft-out" cx="170" cy="150" rx="150" ry="115"/>
+            <ellipse class="z-draft" cx="172" cy="152" rx="58" ry="42"/>
+            <path class="z-road" d="M226 230 C 260 270, 300 300, 330 318"/>
+            <ellipse class="z-draft" cx="365" cy="330" rx="62" ry="42"/>
+            <text class="z-lbl" x="170" y="56">Inside Ring Road 2</text>
+            <text class="z-note" x="172" y="210">City centre</text>
+            <text class="z-lbl" x="365" y="388">Can Gio</text>
+            <text class="z-note" x="250" y="300">c. 50 km</text>
+            <g class="mk"><circle cx="172" cy="152" r="10"/><text x="172" y="152">1</text></g>
+            <g class="mk"><circle cx="70" cy="110" r="10"/><text x="70" y="110">2</text></g>
+            <g class="mk"><circle cx="365" cy="330" r="10"/><text x="365" y="330">3</text></g>
+          </svg>
+          <div class="lez-caption">Schematic, not to scale</div>
+        </div>
+        <ul class="zone-list">
+          <li><span class="n">1</span><div><b>City centre (15 bridges, 20 main roads)</b><span class="tag tag-draft">Draft</span><br>From 01/01/2028 if the City Council passes it. Restricts vehicles not meeting emission standards.<span class="moved">Moved: <s>2026</s> &rarr; <s>mid-2027</s> &rarr; 01/01/2028</span></div></li>
+          <li><span class="n">2</span><div><b>Inside Ring Road 2</b><span class="tag tag-draft">Draft</span><br>From 01/01/2030.</div></li>
+          <li><span class="n">3</span><div><b>Can Gio (Binh Khanh, An Thoi Dong, Can Gio)</b><span class="tag tag-draft">Draft</span><br>Separate roadmap from 2030.<span class="moved">Moved: <s>2026</s> &rarr; 2030</span></div></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Timeline</h4>
+        <div class="rm-wrap"><div class="rm">
+          <div class="rm-step old"><div class="rm-date">10/2025</div><div class="rm-t">2-zone proposal</div><div class="rm-d">Centre + Can Gio from 2026</div></div>
+          <div class="rm-step old"><div class="rm-date">11&ndash;12/2025</div><div class="rm-t">Draft 1</div><div class="rm-d">Centre mid-2027; superseded</div></div>
+          <div class="rm-step old"><div class="rm-date">03/2026</div><div class="rm-t">Council filing planned</div><div class="rm-d">Q2/2026, missed</div></div>
+          <div class="rm-step"><div class="rm-date">11/2026</div><div class="rm-t">Draft 2</div><div class="rm-d">Emission standard replaces mandatory EV switch</div></div>
+          <div class="rm-now"><span>12/2026</span></div>
+          <div class="rm-step fut"><div class="rm-date">01/2027</div><div class="rm-t">Intra-city buses</div><div class="rm-d">Electric / green energy (draft)</div></div>
+          <div class="rm-step fut"><div class="rm-date">Q1/2027</div><div class="rm-t">Council vote</div><div class="rm-d">Expected, per press</div></div>
+          <div class="rm-step fut"><div class="rm-date">07/2027</div><div class="rm-t">Motorbike inspection</div><div class="rm-d">Starts in HCMC</div></div>
+          <div class="rm-step fut"><div class="rm-date">01/2028</div><div class="rm-t">Centre LEZ</div><div class="rm-d">If passed</div></div>
+          <div class="rm-step fut"><div class="rm-date">2030</div><div class="rm-t">Ring Road 2 + Can Gio</div><div class="rm-d">Extension</div></div>
+        </div></div>
+      </div>
+      <div class="lez-now"><ul>
+        <li><b>No LEZ resolution has been passed.</b> Draft 2 and the Q1/2027 vote are from press reports, not confirmed officially.</li>
+        <li>Approach changed from banning gasoline vehicles to restricting those below emission standards.</li>
+      </ul></div>
+    </div>
+
     <div class="card">
       <p class="muted" style="margin-bottom:14px; font-size:12px;">
         Hanoi has run Vietnam's first low-emission zone (LEZ) in part of Hoan Kiem ward since 01/07/2026, restricting only
@@ -378,5 +528,6 @@
 
 <script src="./assets/js/render.js?v=eb4910b39a"></script>
 <script src="./assets/js/app.js?v=740879b7f1"></script>
+<script src="./assets/js/policy.js?v=1fac1795c8"></script>
 </body>
 </html>
