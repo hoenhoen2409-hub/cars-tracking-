@@ -237,6 +237,12 @@ select.filter-select-native:focus { outline: none; border-color: var(--accent); 
 }
 .table tbody td.ta-left { text-align: left; color: var(--ink-3); }
 .table tbody tr:hover { background: #FAFBFB; }
+/* Text-heavy policy tables: wrap and left-align instead of the numeric default. */
+.table.policy-table { min-width: 760px; }
+.table.policy-table thead th { text-align: left; }
+.table.policy-table tbody td { text-align: left; white-space: normal; vertical-align: top; }
+.table.policy-table tbody td:first-child { white-space: nowrap; font-weight: 700; }
+.table.policy-table a { color: var(--accent); }
 .table td.pct.up { color: var(--act-add); }
 .table td.pct.down { color: var(--act-exit); }
 .table td.pct.flat { color: var(--ink-4); }
