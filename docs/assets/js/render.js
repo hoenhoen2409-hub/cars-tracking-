@@ -1179,7 +1179,8 @@ function buildMonthlyBrief(cars, segments) {
     const m = momYoy(by, P);
     return { name: shortBrand(label), yoy: m.yoy, chg: m.mom, share: m.value != null && totIn.value ? (m.value / totIn.value) * 100 : null };
   });
-  const getEx = (p) => totalExBy[p];
+  // Seasonality is read on ex-VinFast PV, matching the "passenger demand" sentence.
+  const getPvEx = (p) => pvExBy[p];
   const P1 = shiftPeriod(P, -1);
   const P2 = shiftPeriod(P, -2);
   const P12 = shiftPeriod(P, -12);
@@ -1202,12 +1203,12 @@ function buildMonthlyBrief(cars, segments) {
   const monthText = buildMonthComment({
     totIn, totEx, pvIn, pvEx, cv, brands, exGainers,
     season: {
-      chg: totEx.mom,
-      norm: seasonalNorm(getEx, P, 1),
-      prevChg: pctChange(totalExBy[P1], totalExBy[P2]),
-      prevNorm: seasonalNorm(getEx, P1, 1),
-      twoChg: pctChange(totalExBy[P], totalExBy[P2]),
-      twoNorm: seasonalNorm(getEx, P, 2),
+      chg: pvEx.mom,
+      norm: seasonalNorm(getPvEx, P, 1),
+      prevChg: pctChange(pvExBy[P1], pvExBy[P2]),
+      prevNorm: seasonalNorm(getPvEx, P1, 1),
+      twoChg: pctChange(pvExBy[P], pvExBy[P2]),
+      twoNorm: seasonalNorm(getPvEx, P, 2),
       month: MONTH_LONG[pm - 1],
       prevMonth: MONTH_LONG[Number(P1.split("-")[1]) - 1],
       prevNote: SEASON_NOTE[Number(P1.split("-")[1])],
