@@ -688,5 +688,20 @@
     "hybrid": 1891.0,
     "bus_chassis": 25.0,
     "passenger_cars_incl_hyundai": 23099
+  },
+  {
+    "period": "2026-11",
+    "year": 2026,
+    "month": 11,
+    "total": 26601,
+    "passenger_cars": 19621,
+    "commercial_vehicles": 6563,
+    "trucks": 4627.0,
+    "buses": 250.0,
+    "special_purpose": 417,
+    "bev": 0.0,
+    "hybrid": 1816.0,
+    "bus_chassis": 0.0,
+    "passenger_cars_incl_hyundai": 22500
   }
 ]
